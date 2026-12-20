@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  <img src="./profile/name.svg" width="100%" alt="Mohammad Mehdi Iraji · Lich">
+  <img src="./profile/name-ja.svg" width="100%" alt="Mohammad Mehdi Iraji · Lich">
 </h1>
 
 <p align="center">
@@ -36,7 +36,7 @@
 </p>
 
 <details>
-<summary><img align="middle" src="https://media1.giphy.com/media/xCSMAYB9m50YTmn8QK/100w.gif" width="22" alt="" title="夏油 傑 · virartz on GIPHY"> &nbsp;<strong>なぜ「オニオンルーティング」と呼ぶの？</strong></summary>
+<summary>🧅 &nbsp;<strong>なぜ「オニオンルーティング」と呼ぶの？</strong></summary>
 
 <img align="right" src="https://media.giphy.com/media/oQht1Hk7HJ8USa5jrK/giphy.gif" width="54" alt="" title="Gojo · Luigi Salas on GIPHY">
 

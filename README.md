@@ -36,7 +36,7 @@
 </p>
 
 <details>
-<summary><img align="middle" src="https://media1.giphy.com/media/xCSMAYB9m50YTmn8QK/100w.gif" width="22" alt="" title="夏油 傑 · virartz on GIPHY"> &nbsp;<strong>Why is it called onion routing?</strong></summary>
+<summary>🧅 &nbsp;<strong>Why is it called onion routing?</strong></summary>
 
 <img align="right" src="https://media.giphy.com/media/oQht1Hk7HJ8USa5jrK/giphy.gif" width="54" alt="" title="Gojo · Luigi Salas on GIPHY">
 
