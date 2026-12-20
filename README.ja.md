@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <img align="middle" src="https://media.giphy.com/media/xCSMAYB9m50YTmn8QK/giphy.gif" width="32" alt="" title="virartz on GIPHY"> &nbsp;<strong>夏油 傑</strong> &nbsp;·&nbsp; <em>夏油が集めるのは呪霊。僕が集めるのはパケット。</em>
+  <img align="middle" src="https://media1.giphy.com/media/xCSMAYB9m50YTmn8QK/100w.gif" width="36" alt="" title="virartz on GIPHY"> &nbsp;<strong>夏油 傑</strong> &nbsp;·&nbsp; <em>夏油が集めるのは呪霊。僕が集めるのはパケット。</em>
 </p>
 
 <details>
