@@ -2,11 +2,9 @@
   <a href="https://github.com/MM-iraji">English</a> &nbsp; / &nbsp; <strong>日本語</strong>
 </p>
 
-<h1 align="center">Mohammad Mehdi Iraji &nbsp;·&nbsp; <samp>Lich</samp> <img align="middle" src="https://media.giphy.com/media/oQht1Hk7HJ8USa5jrK/giphy.gif" width="60" alt="" title="Gojo · Luigi Salas on GIPHY"></h1>
-
-<p align="center">
-  <img align="middle" src="https://media1.giphy.com/media/xCSMAYB9m50YTmn8QK/100w.gif" width="36" alt="" title="夏油 傑 · virartz on GIPHY"> &nbsp;<em>ただの知りたがりです。</em>
-</p>
+<h1 align="center">
+  <img src="./profile/name.svg" width="100%" alt="Mohammad Mehdi Iraji · Lich">
+</h1>
 
 <p align="center">
   サイバーセキュリティを学んでいます。特に関心があるのはネットワーク防御です。<br>
@@ -38,10 +36,13 @@
 </p>
 
 <details>
-<summary>🧅 &nbsp;<strong>なぜ「オニオンルーティング」と呼ぶの？</strong></summary>
+<summary><img align="middle" src="https://media1.giphy.com/media/xCSMAYB9m50YTmn8QK/100w.gif" width="22" alt="" title="夏油 傑 · virartz on GIPHY"> &nbsp;<strong>なぜ「オニオンルーティング」と呼ぶの？</strong></summary>
+
+<img align="right" src="https://media.giphy.com/media/oQht1Hk7HJ8USa5jrK/giphy.gif" width="54" alt="" title="Gojo · Luigi Salas on GIPHY">
 
 [Tor](https://spec.torproject.org/intro/index.html) では、送信するデータを何重にも暗号化します。中継するサーバーは、玉ねぎの皮をむくように暗号化の層を一枚ずつはがして、次へとデータを渡します。
 
+<br clear="right">
 </details>
 
 <!-- Icons from https://github.com/tandpfun/skill-icons at 7f7e691e71aec64e8354bf697835e009d1ad80f8. See icons/LICENSE. -->
