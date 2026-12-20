@@ -2,55 +2,47 @@
   <a href="https://github.com/MM-iraji">English</a> &nbsp; / &nbsp; <strong>日本語</strong>
 </p>
 
-<h1 align="center">Mohammad Mehdi Iraji</h1>
+<h1 align="center">Mohammad Mehdi Iraji &nbsp;·&nbsp; <samp>Lich</samp> <img align="middle" src="https://media.giphy.com/media/oQht1Hk7HJ8USa5jrK/giphy.gif" width="60" alt="" title="Gojo · Luigi Salas on GIPHY"></h1>
 
 <p align="center">
-  サイバーセキュリティを学ぶ学生です。特にネットワークと Linux に興味があります。<br>
-  <a href="mailto:mmiraji.sama@gmail.com">mmiraji.sama@gmail.com</a>
+  サイバーセキュリティを学んでいます。特に関心があるのはネットワーク防御です。<br>
+  通信が途切れた原因を、パケットを一つずつ追いながら突き止めるのが好きです。
 </p>
 
 <p align="center">
-  ⚫ &nbsp; <strong>夏油 傑</strong> &nbsp; · &nbsp; <em>夏油が集めるのは呪霊。僕が集めるのはパケット。</em>
+  ネットワーク・セキュリティ分野のインターンシップを探しています。 &nbsp;·&nbsp; <a href="mailto:mmiraji.sama@gmail.com">mmiraji.sama@gmail.com</a>
 </p>
 
 <h3 align="center">プログラミング言語・Web 技術</h3>
 
 <p align="center">
-  <img src="./icons/Python-Dark.svg" width="42" height="42" alt="Python" title="Python">&nbsp;
-  <img src="./icons/JavaScript.svg" width="42" height="42" alt="JavaScript" title="JavaScript">&nbsp;
-  <img src="./icons/CS.svg" width="42" height="42" alt="C#" title="C#">&nbsp;
-  <img src="./icons/C.svg" width="42" height="42" alt="C" title="C">&nbsp;
-  <img src="./icons/HTML.svg" width="42" height="42" alt="HTML5" title="HTML5">&nbsp;
-  <img src="./icons/CSS.svg" width="42" height="42" alt="CSS3" title="CSS3">
+  <img src="./icons/Python-Dark.svg" width="40" height="40" alt="Python" title="Python">&nbsp;
+  <img src="./icons/JavaScript.svg" width="40" height="40" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="./icons/HTML.svg" width="40" height="40" alt="HTML5" title="HTML5">&nbsp;
+  <img src="./icons/CSS.svg" width="40" height="40" alt="CSS3" title="CSS3">
 </p>
 
 <h3 align="center">OS・開発ツール</h3>
 
 <p align="center">
-  <img src="./icons/Linux-Dark.svg" width="42" height="42" alt="Linux" title="Linux">&nbsp;
-  <img src="./icons/Windows-Dark.svg" width="42" height="42" alt="Windows" title="Windows">&nbsp;
-  <img src="./icons/Bash-Dark.svg" width="42" height="42" alt="Bash" title="Bash">&nbsp;
-  <img src="./icons/Git.svg" width="42" height="42" alt="Git" title="Git">&nbsp;
-  <img src="./icons/MongoDB.svg" width="42" height="42" alt="MongoDB" title="MongoDB">&nbsp;
-  <img src="./icons/VSCode-Dark.svg" width="42" height="42" alt="Visual Studio Code" title="Visual Studio Code">
+  <img src="./icons/Linux-Dark.svg" width="40" height="40" alt="Linux" title="Linux">&nbsp;
+  <img src="./icons/Windows-Dark.svg" width="40" height="40" alt="Windows" title="Windows">&nbsp;
+  <img src="./icons/Bash-Dark.svg" width="40" height="40" alt="Bash" title="Bash">&nbsp;
+  <img src="./icons/Git.svg" width="40" height="40" alt="Git" title="Git">&nbsp;
+  <img src="./icons/MongoDB.svg" width="40" height="40" alt="MongoDB" title="MongoDB">&nbsp;
+  <img src="./icons/Kali-Dark.svg" width="40" height="40" alt="Kali Linux" title="Kali Linux">
 </p>
 
-### 最近の取り組み
-
-**Ubuntu Server** でパッケージのローカルミラーを構築しています。**Wireshark** で DNS の問い合わせを確認し、Web サーバーのアクセスログと照らし合わせながら、リクエストの流れを追うのが好きです。
+<p align="center">
+  <img align="middle" src="https://media.giphy.com/media/xCSMAYB9m50YTmn8QK/giphy.gif" width="32" alt="" title="virartz on GIPHY"> &nbsp;<strong>夏油 傑</strong> &nbsp;·&nbsp; <em>夏油が集めるのは呪霊。僕が集めるのはパケット。</em>
+</p>
 
 <details>
-<summary><strong>パケットクイズ</strong> &nbsp;·&nbsp; TCP 接続ができたら、ダウンロードも成功？</summary>
+<summary>🧅 &nbsp;<strong>なぜ「オニオンルーティング」と呼ぶの？</strong></summary>
 
-次の 3 パケットでキャプチャが終わったとします。
+[Tor](https://spec.torproject.org/intro/index.html) では、送信するデータを何重にも暗号化します。中継するサーバーは、玉ねぎの皮をむくように暗号化の層を一枚ずつはがして、次へとデータを渡します。
 
-```text
-client  →  mirror    SYN
-client  ←  mirror    SYN, ACK
-client  →  mirror    ACK
-```
-
-**まだ分かりません。** この 3 パケットから分かるのは、TCP のハンドシェイクが行われたことだけです。ダウンロードの結果を確かめるには、サーバーのログで HTTP ステータスと送信バイト数を確認し、クライアントが受け取ったファイルのサイズと照合します。
+*涙が出るのは、あとで応答時間を見たときです。*
 
 </details>
 
