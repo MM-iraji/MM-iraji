@@ -5,6 +5,10 @@
 <h1 align="center">Mohammad Mehdi Iraji &nbsp;·&nbsp; <samp>Lich</samp> <img align="middle" src="https://media.giphy.com/media/oQht1Hk7HJ8USa5jrK/giphy.gif" width="60" alt="" title="Gojo · Luigi Salas on GIPHY"></h1>
 
 <p align="center">
+  <img align="middle" src="https://media1.giphy.com/media/xCSMAYB9m50YTmn8QK/100w.gif" width="36" alt="" title="夏油 傑 · virartz on GIPHY"> &nbsp;<em>Just another curious mind.</em>
+</p>
+
+<p align="center">
   I study <strong>cybersecurity</strong> with a focus on <strong>network defense</strong>.<br>
   I like tracing a connection packet by packet to find out where it went wrong.
 </p>
@@ -33,16 +37,10 @@
   <img src="./icons/Kali-Dark.svg" width="40" height="40" alt="Kali Linux" title="Kali Linux">
 </p>
 
-<p align="center">
-  <img align="middle" src="https://media1.giphy.com/media/xCSMAYB9m50YTmn8QK/100w.gif" width="36" alt="" title="virartz on GIPHY"> &nbsp;<strong>夏油 傑</strong> &nbsp;·&nbsp; <em>Geto captures curses. I capture packets.</em>
-</p>
-
 <details>
 <summary>🧅 &nbsp;<strong>Why is it called onion routing?</strong></summary>
 
 [Tor](https://spec.torproject.org/intro/index.html) wraps outgoing data in layers of encryption. Each relay peels off its own layer and passes the data along.
-
-*The tears come later, when you check the latency.*
 
 </details>
 
